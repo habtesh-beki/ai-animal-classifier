@@ -1,0 +1,10 @@
+[theme]
+base="dark"
+primaryColor="#a78bfa"
+
+[browser]
+gatherUsageStats=false
+
+[server]
+maxUploadSize=20
+address="localhost"
